@@ -1,10 +1,10 @@
 # On composites signatures
-This repository provides discusses specific aspects of composite signatures. For now, there is just one topic.
+This repository discusses specific aspects of composite signatures. For now, there is just one topic.
 
 ## Strongly unforgeable signatures do not lead to unique X.509 certificates
 
 Here we provide counter evidence to the claim that the use of signature schemes that fulfill Strong Unforgeability under Chosen Message Attack (SUF-CMA) lead to X.509 certificates that are unique, i.e., even their signature cannot be modified.
-This argument has been used [3] to show that the lack of SUF-CMA in the composite signature scheme defined in draft-ietf-lamps-pq-composite-sigs [1] is a "real-world weakness".
+This argument has been used [3] to show that the lack of SUF-CMA in the composite signature scheme defined in draft-ietf-lamps-pq-composite-sigs [1] is a real-world weakness.
 
 In particular we show that even in a certificate signed with ML-DSA, which achieves SUF-CMA, the signature can be modified while retaining its verifiability with OpenSSL.
 
@@ -39,6 +39,6 @@ In the context of Bitcoin, for which malleable signatures lead to a critical vul
 
 ---
 
-[1] https://datatracker.ietf.org/doc/draft-ietf-lamps-pq-composite-sigs/
-[2] We used OpenSSL 3.5.6 7 Apr 2026 (Library: OpenSSL 3.5.6 7 Apr 2026) on Debian 13
-[3] https://mailarchive.ietf.org/arch/msg/tls/Wo9h9hhKZyqxkjYLDhjFpqvBaoU/
+[1] https://datatracker.ietf.org/doc/draft-ietf-lamps-pq-composite-sigs/  
+[2] We used OpenSSL 3.5.6 7 Apr 2026 (Library: OpenSSL 3.5.6 7 Apr 2026) on Debian 13  
+[3] https://mailarchive.ietf.org/arch/msg/tls/Wo9h9hhKZyqxkjYLDhjFpqvBaoU/  
